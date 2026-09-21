@@ -54,6 +54,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 0.8,
     },
+    {
+      url: `${baseUrl}/pricing`,
+      lastModified: stableFallbackDate,
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/services`,
+      lastModified: stableFallbackDate,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/routes`,
+      lastModified: stableFallbackDate,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
   ];
 
   const areaPages = localAreas.map((area) => ({

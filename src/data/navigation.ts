@@ -13,7 +13,7 @@ export interface DropdownItem {
 export const headerNavLinks: NavItem[] = [
   { label: "หน้าแรก", path: "/" },
   { label: "ส่งมอเตอร์ไซค์", path: "/motorcycle-transport" },
-  { label: "ราคา", path: "/#price" },
+  { label: "ราคา", path: "/pricing" },
   { label: "ผลงานย้ายจริง", path: "/case-studies" },
   { label: "รีวิวลูกค้า", path: "/reviews" },
 ];
