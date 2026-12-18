@@ -149,7 +149,7 @@ export default function AreaPageTemplate({ area, breadcrumbs }: AreaPageTemplate
         <div className="container py-4 position-relative" style={{ zIndex: 1 }}>
           <Breadcrumbs items={breadcrumbItems} />
           
-          <span className="badge bg-warning text-dark mb-2 px-3 py-2 fw-bold" style={{ fontSize: "0.9rem" }}>
+          <span className="badge bg-warning text-dark mb-2 px-3 py-2 fw-bold text-wrap" style={{ fontSize: "0.9rem" }}>
             <i className="bi bi-geo-alt-fill me-1"></i> {area.badgeText}
           </span>
           <h1 className="display-4 fw-bold mb-3" style={{ fontFamily: "var(--font-prompt)", lineHeight: "1.2" }}>
@@ -304,7 +304,7 @@ export default function AreaPageTemplate({ area, breadcrumbs }: AreaPageTemplate
                     </p>
                     <div className="d-flex flex-wrap gap-2">
                       {area.landmarks.map((landmark, idx) => (
-                        <span key={idx} className="badge bg-white text-dark border px-3 py-2 rounded-pill fw-normal" style={{ fontSize: "0.88rem" }}>
+                        <span key={idx} className="badge bg-white text-dark border px-3 py-2 rounded-pill fw-normal text-wrap text-start" style={{ fontSize: "0.88rem" }}>
                           🏢 {landmark}
                         </span>
                       ))}
@@ -320,7 +320,7 @@ export default function AreaPageTemplate({ area, breadcrumbs }: AreaPageTemplate
                     </p>
                     <div className="d-flex flex-wrap gap-2">
                       {area.pickupPoints.map((pt, idx) => (
-                        <span key={idx} className="badge bg-white text-dark border px-3 py-2 rounded-pill fw-normal" style={{ fontSize: "0.88rem" }}>
+                        <span key={idx} className="badge bg-white text-dark border px-3 py-2 rounded-pill fw-normal text-wrap text-start" style={{ fontSize: "0.88rem" }}>
                           📍 {pt}
                         </span>
                       ))}
@@ -336,7 +336,7 @@ export default function AreaPageTemplate({ area, breadcrumbs }: AreaPageTemplate
                     </p>
                     <div className="d-flex flex-wrap gap-2">
                       {area.serviceAreas.map((sa, idx) => (
-                        <span key={idx} className="badge bg-success-subtle text-success-emphasis border border-success-subtle px-3 py-2 rounded-pill fw-normal" style={{ fontSize: "0.88rem" }}>
+                        <span key={idx} className="badge bg-success-subtle text-success-emphasis border border-success-subtle px-3 py-2 rounded-pill fw-normal text-wrap text-start" style={{ fontSize: "0.88rem" }}>
                           ✓ {sa}
                         </span>
                       ))}
@@ -352,7 +352,7 @@ export default function AreaPageTemplate({ area, breadcrumbs }: AreaPageTemplate
                     </p>
                     <div className="d-flex flex-wrap gap-2">
                       {area.popularRoutes.map((route, idx) => (
-                        <span key={idx} className="badge bg-primary-subtle text-primary-emphasis border border-primary-subtle px-3 py-2 rounded-pill fw-normal" style={{ fontSize: "0.88rem" }}>
+                        <span key={idx} className="badge bg-primary-subtle text-primary-emphasis border border-primary-subtle px-3 py-2 rounded-pill fw-normal text-wrap text-start" style={{ fontSize: "0.88rem" }}>
                           🚛 {route}
                         </span>
                       ))}
@@ -418,7 +418,7 @@ export default function AreaPageTemplate({ area, breadcrumbs }: AreaPageTemplate
                 </h4>
                 <div className="d-flex flex-wrap gap-2" itemScope itemType="https://schema.org/Service">
                   {area.popularServices?.map((serv, idx) => (
-                    <span key={idx} className="badge bg-primary px-3 py-2 rounded-pill fw-normal" style={{ fontSize: "0.85rem" }} itemProp="name">
+                    <span key={idx} className="badge bg-primary px-3 py-2 rounded-pill fw-normal text-wrap text-start" style={{ fontSize: "0.85rem" }} itemProp="name">
                       {serv}
                     </span>
                   ))}
@@ -504,7 +504,7 @@ export default function AreaPageTemplate({ area, breadcrumbs }: AreaPageTemplate
                               className="object-fit-cover"
                             />
                           </div>
-                          <div className="flex-grow-1 min-w-0">
+                          <div className="flex-grow-1 overflow-hidden" style={{ minWidth: 0 }}>
                             <span className="badge bg-primary-subtle text-primary mb-1 fw-medium" style={{ fontSize: "0.75rem" }}>
                               {cs.jobType}
                             </span>

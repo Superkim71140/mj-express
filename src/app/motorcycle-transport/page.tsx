@@ -359,7 +359,7 @@ export default function MotorcyclePage() {
       {/* Documents Required Info (Premium Slanted Section) */}
       <section className="docs-section-premium py-5 text-white">
         <div className="container py-4">
-          <div className="row g-5 align-items-center">
+          <div className="row g-4 g-lg-5 align-items-center">
             <div className="col-lg-6">
               <h3 className="fw-bold mb-3 text-warning">เอกสารที่ต้องใช้ในการจัดส่ง</h3>
               <p className="opacity-90 mb-4 lh-lg">

@@ -45,7 +45,7 @@ export default function MotorcycleServiceTemplate({ service }: Props) {
             <span className="text-primary fw-semibold">{service.serviceName}</span>
           </div>
 
-          <div className="row align-items-center g-5">
+          <div className="row align-items-center g-4 g-lg-5">
             {/* Left Column: Primary Text & CTA */}
             <div className="col-lg-6">
               <span className="badge bg-primary-subtle text-primary px-3 py-2 rounded-pill mb-3 fw-semibold">
@@ -227,7 +227,7 @@ export default function MotorcycleServiceTemplate({ service }: Props) {
       {/* Detail Content Section */}
       <section className="py-5" style={{ backgroundColor: "#fafbfc" }}>
         <div className="container" style={{ maxWidth: "1000px" }}>
-          <div className="row g-5 align-items-center">
+          <div className="row g-4 g-lg-5 align-items-center">
             {/* Left Column: Spec card */}
             <div className="col-md-5">
               <div className="p-4 rounded-4 border-0 shadow-sm bg-white position-relative">

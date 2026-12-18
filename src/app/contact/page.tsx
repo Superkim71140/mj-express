@@ -147,7 +147,7 @@ export default function ContactPage() {
       {/* Form and Maps sections */}
       <section className="py-5 mt-4">
         <div className="container">
-          <div className="row g-5 align-items-stretch">
+          <div className="row g-4 g-lg-5 align-items-stretch">
             {/* Left side Form Card */}
             <div className="col-lg-5">
               <div className="info-box premium-card h-100 d-flex flex-column justify-content-between">
